@@ -1,0 +1,107 @@
+/* ===== Craving Jar brand theme =====
+   Green  #268527  (logo background)
+   Dark   #1a5c1b  (hover / depth)
+   Yellow #ffdd00  (logo lettering)
+*/
+:root{ --cj-green:#268527; --cj-dark:#1a5c1b; --cj-yellow:#ffdd00; --cj-cream:#adf7a5; }
+
+body{ font-family:'Roboto',sans-serif; }
+.block-title, .ft-title, .banner-text h1, .group-title, .feature-box h3, .storage-box h3, .custom-lead{
+  font-family:'Baloo 2','nautilus_pompiliusregular',cursive; letter-spacing:.5px; }
+
+/* header + hero */
+.header-block-top .navbar-brand img{ height:72px; width:auto; }
+.main-menu nav li a{ padding-top:36px; }
+.main-menu .navbar-default .navbar-nav .active a, .main-menu .navbar-default .navbar-nav li a:hover{ color:var(--cj-yellow); }
+.main-menu nav li a::after{ background:var(--cj-yellow); }
+.banner{ background-image:linear-gradient(rgba(10,50,12,.72),rgba(10,50,12,.78)), url(../images/pickles/vegetarian-pickles.jpg); background-size:cover; background-position:center; }
+.hero-logo{ width:230px; max-width:60%; height:auto; margin:0 auto 10px; display:block; filter:drop-shadow(0 6px 18px rgba(0,0,0,.35)); }
+.banner-text h1{ font-size:56px; line-height:1.15; color:#fff; }
+.banner-text h2{ color:var(--cj-yellow); font-family:'Baloo 2',cursive; font-weight:600; }
+.book-btn a{ color:#fff; }
+.book-btn a.table-btn-alt{ background:var(--cj-yellow); border:3px solid var(--cj-yellow); color:var(--cj-dark); margin-left:12px; }
+.book-btn a.table-btn-alt:hover{ color:#fff; }
+.hvr-underline-from-center::before{ background:var(--cj-dark); }
+.book-btn a:hover{ border-color:var(--cj-dark); }
+.book-btn a.table-btn-alt:hover{ border-color:var(--cj-dark); }
+.book-btn a.table-btn-alt::before{ background:var(--cj-dark); }
+
+/* story */
+.about-main h3{ color:#222; }
+.story-quote{ border-left:4px solid var(--cj-yellow); padding-left:15px; font-style:italic; color:#1a5c1b; font-weight:500; }
+
+/* features */
+.features-main{ background:var(--cj-cream); }
+.col-lg-15{ position:relative; min-height:1px; padding:0 15px; }
+@media (min-width:1200px){ .col-lg-15{ width:20%; float:left; } }
+.features-row{ margin-top:50px; }
+.feature-box{ text-align:center; padding:30px 20px; background:#fff; border-radius:18px; box-shadow:0 8px 24px rgba(38,133,39,.12); margin-bottom:30px; min-height:290px; border-bottom:5px solid var(--cj-yellow); transition:transform .3s; }
+.feature-box:hover{ transform:translateY(-6px); }
+.feature-icon{ width:80px; height:80px; line-height:80px; margin:0 auto 18px; border-radius:50%; background:var(--cj-green); color:var(--cj-yellow); font-size:34px; text-align:center; }
+.feature-box h3{ font-size:21px; color:var(--cj-green); margin:0 0 10px; }
+.feature-box p{ color:#555; margin:0; }
+
+/* pickles menu */
+.pickle-group{ margin-top:55px; }
+.group-title{ text-align:center; font-size:30px; margin:0 0 35px; color:#222; position:relative; }
+.group-title::before{ content:''; position:absolute; left:0; right:0; top:55%; border-top:2px dashed #cfcfcf; }
+.group-title span{ position:relative; background:#d4ff93; padding:0 22px; }
+.group-title span::after{ content:''; display:block; width:60px; height:5px; border-radius:3px; background:var(--cj-green); margin:6px auto 0; }
+.offer-item{ background:var(--cj-cream); border-radius:60px 18px 18px 60px; padding:12px; }
+.offer-item img{ width:92px; height:92px; padding:4px; object-fit:cover; border:3px solid var(--cj-green); }
+.offer-item div{ width:calc(100% - 100px); }
+.offer-item div h3{ font-size:22px; }
+
+/* custom order */
+.custom-main{ background:linear-gradient(rgba(26,92,27,.9),rgba(26,92,27,.92)), url(../images/pickles/Industrial\ Pickle\ Production\ with\ Spices.png) center/cover; color:#fff; }
+.custom-main .custom-title{ color:var(--cj-yellow); }
+.custom-lead{ font-size:26px; color:#fff; margin:10px 0 12px; }
+.custom-main p{ color:#f1f8e9; font-size:18px; }
+.min-order{ display:inline-block; margin:25px 0 30px; padding:12px 34px; border:3px dashed var(--cj-yellow); border-radius:50px; font-family:'Baloo 2',cursive; font-size:34px; color:var(--cj-yellow); }
+.min-order span{ font-size:16px; color:#fff; text-transform:uppercase; letter-spacing:2px; margin-right:10px; }
+.custom-main .book-btn a{ background:var(--cj-yellow); border-color:var(--cj-yellow); color:var(--cj-dark); }
+.custom-main .book-btn a:hover{ color:#fff; border-color:#fff; }
+
+/* gallery */
+.gallery-tagline{ font-family:'Baloo 2',cursive; color:var(--cj-green); margin:0 0 10px; }
+.gal-item a::after{ background-color:rgba(38,133,39,.8); }
+
+/* storage */
+.storage-main{ background:var(--cj-cream); }
+.storage-row{ margin-top:45px; }
+.storage-box{ text-align:center; padding:10px 20px 20px; }
+.storage-box h3{ font-size:22px; color:#222; }
+.storage-note{ margin-top:25px; font-family:'Baloo 2',cursive; font-size:26px; color:var(--cj-green); }
+
+/* footer */
+.footer-news{ background:linear-gradient(rgba(10,50,12,.85),rgba(10,50,12,.9)), url(../images/pickles/Rustic\ Pickle\ Spice\ Table.png) center/cover; }
+.footer-news p{ color:#f1f8e9; text-align:center; font-size:18px; }
+.order-form{ margin-top:25px; }
+.order-form input, .order-form textarea{ width:100%; padding:14px 18px; margin-bottom:15px; border:2px solid transparent; border-radius:6px; background:#fff; color:#222; }
+.order-form input:focus, .order-form textarea:focus{ outline:none; border-color:var(--cj-yellow); }
+.order-form button{ display:block; margin:5px auto 0; background:var(--cj-yellow); border:3px solid var(--cj-yellow); color:var(--cj-dark); padding:12px 34px; font-weight:700; text-transform:uppercase; cursor:pointer; position:relative; overflow:hidden; }
+.order-form button:hover{ color:#fff; }
+.footer-box-a h3, .footer-box-b h3, .footer-box-c h3, .footer-box-d h3{ color:var(--cj-yellow); }
+.footer-box-c p i{ color:var(--cj-yellow); }
+.footer-logo img{ height:110px; width:auto; }
+.footer-tagline{ color:var(--cj-yellow); font-family:'Baloo 2',cursive; font-size:20px; margin-top:8px; }
+.copyright-main{ background:var(--cj-green); }
+.copy-title a{ color:var(--cj-yellow); }
+
+@media (max-width:767px){
+  .banner-text h1{ font-size:36px; }
+  .book-btn a.table-btn-alt{ margin:12px 0 0; display:inline-block; }
+  .header-block-top .navbar-brand img{ height:56px; }
+  .offer-item{ border-radius:50px 14px 14px 50px; }
+}
+
+/* --- fixes --- */
+.hero-logo{ width:170px; margin-top:70px; }
+.banner-cell{ padding-top:20px; }
+.pickle-group .row{ display:flex; flex-wrap:wrap; }
+.pickle-group .row:before, .pickle-group .row:after{ display:none; }
+.pickle-group .row > div{ display:flex; }
+.pickle-group .offer-item{ width:100%; margin-bottom:22px; min-height:118px; display:flex; align-items:center; }
+.pickle-group .offer-item img{ float:none; flex:0 0 92px; }
+.pickle-group .offer-item div{ float:none; width:auto; flex:1; }
+.gallery-tagline{ font-size:24px; }

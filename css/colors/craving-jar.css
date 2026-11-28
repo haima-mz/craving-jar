@@ -1,0 +1,135 @@
+.navbar-default .navbar-toggle .icon-bar{
+	background-color: #268527;
+}
+.main-menu .navbar-default .navbar-nav .active a{
+	color: #268527;
+}
+.main-menu nav li a::after {
+    background: #268527;
+}
+.typer{
+	color: #268527 !important;
+}
+.banner-text h2{
+	color: #268527
+}
+.book-btn a{
+	background: #268527;
+	border: 3px solid #268527;
+}
+.book-btn a:hover{
+	border: 3px solid #1a5c1b;
+}
+.hvr-underline-from-center::before{
+	background:#1a5c1b;
+}
+.block-title{
+	color: #268527;
+}
+.item-type-zoom .item-hover:hover::before{
+	background: rgba(38, 133, 39, 0.55);
+}
+.special-box .owl-theme .owl-controls .owl-page.active span{
+	background: #268527;
+}
+.offer-item div h3{
+	color: #268527;
+}
+.tab-menu .is-active{
+	background: #268527;
+}
+.tab-menu .slick-arrow.slick-prev{
+	background: #268527 url(../../images/back.png) no-repeat center;
+	background-position: 2px 4px;
+}
+.tab-menu .slick-arrow.slick-next{
+	background: #268527 url(../../images/next.png) no-repeat center;
+	background-position: 7px 4px;
+}
+
+.offer-item .offer-price{
+	border: 1px solid #268527;
+}
+.sf-team:hover .text-col{
+	background-color: #268527;
+}
+.gal-item a::after{
+	background-color: rgba(38, 133, 39, 0.8);
+}
+.overlay i:hover{
+	border: 1px solid #268527;
+	color: #268527;
+}
+.blog-btn-v a{
+	background: #268527;
+	border: 3px solid #268527;
+}
+.book-srv a{
+	background: #268527;
+	border: 3px solid #268527;
+}
+
+.panel-pricing .panel-heading{
+	background: #268527;
+}
+.panel-pricing{
+	border: 1px solid #268527;
+}
+.panel-body p strong span{
+	color: #268527;
+}
+.pricing-main .panel-footer a{
+	background: #268527;
+	border: 3px solid #268527;
+}
+.pricing-main .panel-footer a:hover{
+	border: 3px solid #1a5c1b;
+}
+
+.reserve-book-btn button{
+	background: #268527;
+	border: 3px solid #268527;
+}
+.reserve-book-btn button:hover a{
+	color:#000000;
+}
+.footer-news form a{
+	background: #268527;
+}
+.footer-news form a:hover{
+	border: 2px dotted #268527;
+}
+.footer-box-a h3{
+	color: #268527;
+}
+.footer-box-b h3{
+	color: #268527;
+}
+.footer-box-c h3{
+	color: #268527;
+}
+.footer-box-d h3{
+	color: #268527;
+}
+.footer-box-c p a:hover{
+	color: #268527;
+}
+.footer-box-b ul li a:hover{
+	color: #268527;
+}
+
+.footer-box .socials-box a:hover .social-circle-border{
+	color: #268527;
+}
+
+.footer-box-c p i{
+	color: #268527;
+}
+
+.copyright-main{
+	background: #268527;
+}
+
+#color-panel a.panel-button:hover{
+	color: #268527;		
+}
